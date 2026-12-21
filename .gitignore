@@ -1,0 +1,16 @@
+# Build & local caches
+.pio/
+.docker-cfg/
+.DS_Store
+__pycache__/
+*.pyc
+
+# Hardware factory ROM dumps (never commit)
+backup/
+
+# Generated LittleFS binaries (rebuild via ./dev.sh assets && python3 scripts/build_audio.py)
+data/
+docs/pokedex.html
+
+# Local-only private custom character packs
+assets/custom/
